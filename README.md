@@ -1,0 +1,2 @@
+# Haaautomation
+Automated vulnerability scanner.
